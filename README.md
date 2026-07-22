@@ -5,8 +5,9 @@ Proyek ini adalah aplikasi web berbasis **Laravel 10** yang dikonfigurasi menggu
 ---
 
 ## 👤 Informasi Mahasiswa
-- **Nama/Username:** 24083000139-art
-- **Email:** 24083000139@student.unmer.ac.id
+- **Nama/Username:** Jacobus Christiano Pala Odja
+- **NIM:** 24083000139
+- **Kelas:** 4E
 
 ---
 
